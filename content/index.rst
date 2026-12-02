@@ -16,7 +16,7 @@ Nordic Basic Scientific Computing 2027
    :caption: Attend
 
    registration
-   Registration link <https://link.webropol.com/ep/nobsc27>
+   👉 Registration link <https://link.webropol.com/ep/nobsc27>
    practical-info
 
 .. toctree::
@@ -26,7 +26,7 @@ Nordic Basic Scientific Computing 2027
    schedule
    unconference
    call-for-sessions
-   Submission link <https://indico.neic.no/event/300/abstracts/>
+   👉 Submission link <https://indico.neic.no/event/300/abstracts/>
 
 Nordic Basic Scientific Computing is a gathering of those interested
 in supporting {scientific,research} {computing,data} (and a
