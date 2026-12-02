@@ -108,6 +108,7 @@ html_context = {
     "conf_py_path": conf_py_path,
 }
 html_logo = "img/NoBSC-2027-button.png"
+html_favicon = "img/NoBSC-2027-button.favicon.png"
 
 # Intersphinx mapping.  For example, with this you can use
 # :py:mod:`multiprocessing` to link straight to the Python docs of that module.
