@@ -4,10 +4,10 @@
 https://link.webropol.com/ep/nobsc27
 :::
 
-Registration is open, and we estimate we can take a max of 50-70
-participants.
+Registration is open until mid- or late-January (or sooner if we reach
+capacity), and we estimate we can take a max of 50-70 participants.
 
-We aim to have two types of registration:
+We have two types of registration:
 
 * **Professional registration (150 EUR)** which fully covers the cost
   of attending and allows you to organize satellite sessions in our
