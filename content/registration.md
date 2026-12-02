@@ -1,8 +1,11 @@
 # Registration
 
-Registration will open later, and will likely be priced around 100-150
-EUR.  Due to venue capacity and trying to keep it informal, we
-estimate we can take a max of 50-70 participants.
+:::{admonition} Registration link
+https://link.webropol.com/ep/nobsc27
+:::
+
+Registration is open, and we estimate we can take a max of 50-70
+participants.
 
 We aim to have two types of registration:
 

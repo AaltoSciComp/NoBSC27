@@ -1,6 +1,10 @@
 Call for contributions
 =======================
 
+.. admonition:: Submission link
+
+   https://indico.neic.no/event/300/abstracts/
+
 The theme of this conference is how we actually work and "the problems
 we found along the way", not "advertising our product".  You can
 present ideas, what you couldn't do, open problems, things you need
@@ -46,3 +50,10 @@ Community:
 * How my team solves some problem.
 * My thinking about some problem.
 * Book/video/event review and summary.
+
+
+Satellite sessions
+------------------
+
+If you want to organize your own meetup before/after, contact the
+organizers at NoBSC@list.aalto.fi.

@@ -19,6 +19,18 @@ Supported by
 * Aalto Scientific Computing (Science-IT): Staff time
 * CSC - IT Center for Science: Staff time
 
+A portion of Aalto RSE work and the room reservations are funded by
+the EU LUMI AI Factory Service Center grant from 2025-2028.  The
+following statement covers that portion:
+
+.. image:: https://github.com/AaltoSciComp/aaltoscicomp-graphics/blob/master/external/EU-co-funded.png?raw=true
+   :width: 25%
+
+.. image:: https://github.com/AaltoSciComp/aaltoscicomp-graphics/blob/master/external/EuroHPC-horiz.png?raw=true
+   :width: 25%
+
+
+
 
 History of NoBSC
 ----------------
@@ -52,6 +64,8 @@ again in person - some of the same people, many different people.
 While it was ad-hoc and had no budget, it got the job of "meeting each
 other" done.  The attendees wanted to continue, and we currently plan
 to repeat the event in 2027.
+
+
 
 Past logos
 ----------

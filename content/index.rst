@@ -9,12 +9,14 @@ Nordic Basic Scientific Computing 2027
    about
    sponsorship
    faq
+   contact
 
 .. toctree::
    :hidden:
    :caption: Attend
 
    registration
+   Registration link <https://link.webropol.com/ep/nobsc27>
    practical-info
 
 .. toctree::
@@ -24,6 +26,7 @@ Nordic Basic Scientific Computing 2027
    schedule
    unconference
    call-for-sessions
+   Submission link <https://indico.neic.no/event/300/abstracts/>
 
 Nordic Basic Scientific Computing is a gathering of those interested
 in supporting {scientific,research} {computing,data} (and a
@@ -69,6 +72,7 @@ Basic info:
   for satellite meetings.
 * For more info, see `the 2026 edition
   <https://aaltoscicomp.github.io/NoBSC26/>`__
+* Organizer contact: NoBSC@list.aalto.fi
 
 
 Chat
@@ -81,3 +85,17 @@ channels:
 
 * `#scicomp-teams` - attendees and people working on computing teams
 * `#NoBSC-2027-org` - organizer planning.
+
+
+Sponsors
+--------
+
+A portion of Aalto RSE work and the room reservations are funded by
+the EU LUMI AI Factory Service Center grant from 2025-2028.  The
+following statement covers that portion:
+
+.. image:: https://github.com/AaltoSciComp/aaltoscicomp-graphics/blob/master/external/EU-co-funded.png?raw=true
+   :width: 25%
+
+.. image:: https://github.com/AaltoSciComp/aaltoscicomp-graphics/blob/master/external/EuroHPC-horiz.png?raw=true
+   :width: 25%
