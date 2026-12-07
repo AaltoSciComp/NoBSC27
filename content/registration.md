@@ -1,7 +1,7 @@
 # Registration
 
 :::{admonition} Registration link
-https://link.webropol.com/ep/nobsc27
+[https://link.webropol.com/ep/nobsc27](https://link.webropol.com/ep/nobsc27)
 :::
 
 Registration is open until mid- or late-January (or sooner if we reach
@@ -31,7 +31,11 @@ fees are set at the bare minimum to make the event sustainable.
 manage these processes.  We won't mind if you can transfer your
 registration to someone else.**
 
-**If you want to organize satellite sessions (professional attendees),
+**Conference fee needs to be paid alongside registration, 
+within 20 min after clicking the "Register" button. 
+Payment can be made via bank transfer, mobile or card payment.**
+
+If you want to organize satellite sessions (professional attendees),
 contact the organizers - we have four rooms paid for, and it would be
 good to use them.  We have them available Wednesday morning and Friday
-afternoon.**
+afternoon.
