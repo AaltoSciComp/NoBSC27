@@ -11,7 +11,7 @@ suitable for anything from small meetings to workshops with laptops.
 
 ## Schedule outline
 
-Note: A [CSC
+Note: A [CSC Scientific Computing
 ambassadors](https://csc.fi/en/blog/csc-scientific-computing-ambassadors-strengthening-collaboration/)
 meeting is the Tuesday before and can easily be combined with NoBSC.
 
