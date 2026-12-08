@@ -90,7 +90,7 @@ channels:
 Sponsors
 --------
 
-A portion of Aalto RSE work and the room reservations are funded by
+A portion of our organizers work time and the room reservations are funded by
 the EU LUMI AI Factory Service Center grant from 2025-2028.  The
 following statement covers that portion:
 
