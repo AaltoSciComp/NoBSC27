@@ -19,7 +19,7 @@ Supported by
 * Aalto Scientific Computing (Science-IT): Staff time
 * CSC - IT Center for Science: Staff time
 
-A portion of Aalto RSE work and the room reservations are funded by
+A portion of the organizers work and the room reservations are funded by
 the EU LUMI AI Factory Service Center grant from 2025-2028.  The
 following statement covers that portion:
 
