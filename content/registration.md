@@ -31,9 +31,10 @@ fees are set at the bare minimum to make the event sustainable.
 manage these processes.  We won't mind if you can transfer your
 registration to someone else.**
 
-**Conference fee needs to be paid alongside registration, 
+**Please note that the conference fee needs to be paid alongside registration, 
 within 20 min after clicking the "Register" button. 
-Payment can be made via bank transfer, mobile or card payment.**
+Payment can be made via bank transfer, mobile or card payment. 
+If you need an alternative way of paying, please contact us.**
 
 If you want to organize satellite sessions (professional attendees),
 contact the organizers - we have four rooms paid for, and it would be
