@@ -62,8 +62,7 @@ online, and our `collaboration was focused on online events
 `In February 2026 <https://aaltoscicomp.github.io/NoBSC26/>`__, we met
 again in person - some of the same people, many different people.
 While it was ad-hoc and had no budget, it got the job of "meeting each
-other" done.  The attendees wanted to continue, and we currently plan
-to repeat the event in 2027.
+other" done.  The attendees wanted to continue, so we do it again in 2027.
 
 
 
